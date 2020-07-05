@@ -1,0 +1,1 @@
+Aim of this project is to create a clock based on esp32 and LED matrix
